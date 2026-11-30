@@ -12,7 +12,7 @@ let package = Package(
         .library(name: "moengage-geofence-ios", targets: ["moengage_geofence_ios"])
     ],
     dependencies: [
-        .package(url: "https://github.com/moengage/apple-plugin-geofence.git", exact: "5.03.0"),
+        .package(url: "https://github.com/moengage/apple-plugin-geofence.git", exact: "5.04.1"),
         // For development
         // .package(path: "../../../../../../../../apple-plugin-geofence")
     ],

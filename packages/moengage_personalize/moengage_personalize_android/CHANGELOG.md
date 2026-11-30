@@ -1,5 +1,11 @@
 # MoEngage Personalize Android Plugin
 
+# Release Date
+
+## Release Version
+
+- [patch] `android-bom` version updated to `4.7.1`.
+
 # 17-11-2026
 
 ## 2.1.0

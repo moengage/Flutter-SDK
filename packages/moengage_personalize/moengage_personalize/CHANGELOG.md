@@ -1,5 +1,14 @@
 # MoEngage Personalize Plugin
 
+# Release Date
+
+## Release Version
+
+- Android
+  - [patch] `android-bom` version updated to `4.7.1`.
+- iOS
+    - [minor] Updated `MoEngage-iOS-SDK` to `11.05.1`.
+
 # 17-11-2026
 
 ## 2.1.0
