@@ -1,5 +1,11 @@
 # MoEngage Flutter Platform Interface
 
+# Release Date
+
+## Release Version
+
+- [minor] Deprecated `UserDeletionData`. It will be removed in `moengage_flutter` 12.0.0.
+
 # 17-11-2026
 
 ## 5.1.0
