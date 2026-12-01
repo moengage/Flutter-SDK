@@ -1,5 +1,11 @@
 # MoEngage Recommendations Platform Interface
 
+# Release Date
+
+## Release Version
+
+- [patch] Updated `moengage_flutter` minimum version to `11.1.0`.
+
 # 17-11-2026
 
 ## 1.0.0

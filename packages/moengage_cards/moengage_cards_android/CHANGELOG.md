@@ -1,5 +1,11 @@
 # MoEngage Cards Android Plugin
 
+# Release Date
+
+## Release Version
+
+- [patch] `android-bom` version updated to `4.7.1`.
+
 # 17-11-2026
 
 ## 6.1.0

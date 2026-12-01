@@ -1,5 +1,15 @@
 # MoEngage Flutter Plugin
 
+# Release Date
+
+## Release Version
+
+- [minor] Deprecated client-side user deletion `deleteUser()` API and `UserDeletionData`. It will be removed in `moengage_flutter` 12.0.0. Use the MoEngage server-to-server Delete User API instead.
+- Android
+  - [patch] `android-bom` version updated to `4.7.1`.
+- iOS
+    - [minor] Updated `MoEngage-iOS-SDK` to `11.05.1`.
+
 # 17-11-2026
 
 ## 11.1.0

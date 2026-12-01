@@ -20,7 +20,7 @@ Pod::Spec.new do |s|
   s.platform         = :ios, '13.0'
 
   s.dependency 'Flutter'
-  s.dependency 'MoEngagePluginRecommendations', '1.0.0'
+  s.dependency 'MoEngagePluginRecommendations', '1.1.1'
   s.static_framework = true
 
   # Flutter.framework does not contain a i386 slice.

@@ -12,7 +12,7 @@ let package = Package(
         .library(name: "moengage-recommendations-ios", targets: ["moengage_recommendations_ios"])
     ],
     dependencies: [
-        .package(url: "https://github.com/moengage/apple-plugin-recommendations.git", exact: "1.0.0"),
+        .package(url: "https://github.com/moengage/apple-plugin-recommendations.git", exact: "1.1.1"),
         // For development
         // .package(path: "../../../../../../../../apple-plugin-recommendations"),
     ],

@@ -21,7 +21,7 @@ dependencies:
   flutter:
     sdk: flutter
   moengage_recommendations_platform_interface: ^1.0.0
-  moengage_flutter: ^11.0.0
+  moengage_flutter: ^11.1.0
 
 dev_dependencies:
   flutter_test:
