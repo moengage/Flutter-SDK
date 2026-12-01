@@ -408,6 +408,11 @@ class MoEngageFlutter {
   /// Note: This API is only applicable for Android Platform
   /// @returns - Instance of [Future] of type [UserDeletionData]
   /// @since 6.1.0
+  @Deprecated(
+    'Client-side user deletion is deprecated and will be removed in '
+    'moengage_flutter 12.0.0. Use the MoEngage server-to-server Delete User '
+    'API instead.',
+  )
   Future<UserDeletionData> deleteUser() {
     return _platform.deleteUser(appId);
   }
