@@ -1,13 +1,13 @@
 # MoEngage Flutter Inbox Plugin
 
-# Release Date
+# 01-12-2026
 
-## Release Version
+## 10.2.0
 
 - Android
-  - [patch] `android-bom` version updated to `4.7.1`.
+  - `android-bom` version updated to `4.7.1`.
 - iOS
-    - [minor] Updated `MoEngage-iOS-SDK` to `11.05.1`.
+    - Updated `MoEngage-iOS-SDK` to `11.05.1`.
 
 # 17-11-2026
 

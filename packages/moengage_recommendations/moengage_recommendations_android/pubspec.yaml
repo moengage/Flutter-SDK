@@ -1,6 +1,6 @@
 name: moengage_recommendations_android
 description: Android implementation of the moengage_recommendations plugin
-version: 1.0.0
+version: 1.0.1
 homepage: https://www.moengage.com
 
 environment:

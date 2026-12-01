@@ -1,10 +1,10 @@
 # MoEngage Personalize iOS Plugin
 
-# Release Date
+# 01-12-2026
 
-## Release Version
+## 2.2.0
 
-- [minor] Updated `MoEngage-iOS-SDK` to `11.05.1`.
+- Updated `MoEngage-iOS-SDK` to `11.05.1`.
 
 # 17-11-2026
 

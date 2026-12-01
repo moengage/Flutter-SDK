@@ -1,10 +1,10 @@
 # MoEngage Recommendations iOS Plugin
 
-# Release Date
+# 01-12-2026
 
-## Release Version
+## 1.1.0
 
-- [minor] Updated `MoEngage-iOS-SDK` to `11.05.1`.
+- Updated `MoEngage-iOS-SDK` to `11.05.1`.
 
 # 17-11-2026
 

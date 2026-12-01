@@ -1,10 +1,10 @@
 # MoEngage Inbox Android Plugin
 
-# Release Date
+# 01-12-2026
 
-## Release Version
+## 5.1.1
 
-- [patch] `android-bom` version updated to `4.7.1`.
+- `android-bom` version updated to `4.7.1`.
 
 # 17-11-2026
 
