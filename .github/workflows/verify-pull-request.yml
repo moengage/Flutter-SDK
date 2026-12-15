@@ -12,23 +12,24 @@ jobs:
       group: ${{ github.head_ref }}-${{ github.event_name }}
       cancel-in-progress: true
     steps:
-      - name: Checkout sdk automation scripts
+      # Public CI actions, pinned so a change there reaches this check only when the pin is bumped.
+      # The check needs no stored token.
+      - name: Checkout CI actions
         uses: actions/checkout@v7
         with:
-          repository: moengage/sdk-automation-scripts
-          path: sdk-automation-scripts
-          token: ${{ secrets.SDK_BOT_ACCESS_TOKEN }}
-      - name: Automation script setup
-        uses: ./sdk-automation-scripts/actions/flutter-repository-setup
-        env:
-          SDK_BOT_ACCESS_TOKEN: ${{ secrets.SDK_BOT_ACCESS_TOKEN }}
+          repository: moengage/sdk-ci-actions
+          ref: ffdbf1425d37884eac106cf5d0465692b0092424 # v2
+          path: sdk-ci-actions
+          persist-credentials: false
+      - name: Repository setup
+        uses: ./sdk-ci-actions/actions/flutter-repository-setup
       - name: Checkout 🔔
         uses: actions/checkout@v7
         with:
           fetch-depth: 0
           fetch-tags: true
           path: source
-          token: ${{ secrets.SDK_BOT_ACCESS_TOKEN }}
+          persist-credentials: false
       - name: Melos Bootstrap
         working-directory: source
         run:  melos bootstrap
