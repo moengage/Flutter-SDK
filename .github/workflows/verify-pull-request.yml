@@ -12,13 +12,14 @@ jobs:
       group: ${{ github.head_ref }}-${{ github.event_name }}
       cancel-in-progress: true
     steps:
-      # Public CI actions, pinned so a change there reaches this check only when the pin is bumped.
+      # Public CI actions, pinned to a release tag (protected: it can't be moved or deleted), so a
+      # change there reaches this check only when the tag here is bumped.
       # The check needs no stored token.
       - name: Checkout CI actions
         uses: actions/checkout@v7
         with:
           repository: moengage/sdk-ci-actions
-          ref: ffdbf1425d37884eac106cf5d0465692b0092424 # v2
+          ref: v2
           path: sdk-ci-actions
           persist-credentials: false
       - name: Repository setup
