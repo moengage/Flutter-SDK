@@ -6,11 +6,12 @@
     - Release Date Placeholder = `## Release Version`
     - [Release Type (major / minor / patch)] TicketNumber: <Content>
 - After QA, merge the feature/bugfix branch into `development`
-- Trigger the release workflow from `development`
+- Trigger the **Flutter Release Plugins** workflow in `moengage/sdk-automation-scripts`. It merges
+  `development` into `master`, bumps versions, publishes to pub.dev, tags and creates the GitHub releases.
 
 ## Publishing a brand-new module for the first time
 
-The `release-plugins.yml` workflow (via `publish.yml`) publishes with a Google service-account-derived
+The **Flutter Release Plugins** workflow (via **Flutter Publish**, both in `moengage/sdk-automation-scripts`) publishes with a Google service-account-derived
 pub.dev token (`gcloud auth print-identity-token | dart pub token add ...`). pub.dev
 does **not** allow that (or any other automated/CI credential) to publish the first
 version of a package that has never existed on pub.dev before - see
@@ -85,7 +86,7 @@ It:
    packages with a clear pub error) and `dart pub publish --dry-run` for review.
 5. Asks for a single `y`/`n` confirmation, then, only on `y`, hands the actual
    publishing to `melos publish --no-dry-run --no-git-tag-version --yes`
-   scoped to those packages - the same command `publish.yml` uses, so
+   scoped to those packages - the same command **Flutter Publish** uses, so
    melos's own topological ordering puts a federated module's
    `_platform_interface` on pub.dev before the `_android`/`_ios` packages and
    the app-facing package that pin it.
@@ -99,11 +100,12 @@ It creates **no git tag** and does **no `git commit`/`git push`**.
 2. On `https://pub.dev/packages/<package-name>/admin` for each newly-published
    package, go to the "Admin" tab -> "Publishing with Google Cloud Service
    account" and enter the service account's email address (the `client_email`
-   field inside the JSON key stored in this repo's `SERVICE_ACCOUNT` GitHub
-   secret, the same one `publish.yml` authenticates with). This is
+   field inside the JSON key stored in the `SERVICE_ACCOUNT` secret of the
+   `flutter_pub_publish` environment in `moengage/sdk-automation-scripts`, the same one
+   **Flutter Publish** authenticates with). This is
    what authorizes that service account to publish this package automatically
    from here on - it can only be done after the first version exists.
-3. Trigger the "Release Plugins" workflow from `development` as normal.
+3. Trigger **Flutter Release Plugins** in `moengage/sdk-automation-scripts` as normal.
    Pre-release automation reads your already-committed `[major]/[minor]/[patch]`
    marker and bumps the version from the `0.0.1` baseline accordingly - e.g. a
    `[major]` marker takes `0.0.1` straight to `1.0.0`, the expected first real
